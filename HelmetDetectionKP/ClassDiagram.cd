@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="HelmetDetectionKP.HelmetDetectionModel">
+    <Position X="8" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AQAAAAAAACAAIAAAAAAAAAAAAAAAACAgAAAAgAAAAAA=</HashCode>
+      <FileName>HelmetDetectionModel.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="HelmetDetectionKP.DetectionResult">
+    <Position X="8" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAgBACAAAAAAAAAAEAAAIAAAAAAAAAAAAAAYAA=</HashCode>
+      <FileName>DetectionResult.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="HelmetDetectionKP.Form1">
+    <Position X="6.5" Y="1.75" Width="1.5" />
+    <NestedTypes>
+      <Class Name="HelmetDetectionKP.Form1.PersonAssessment" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>Form1.cs</NewMemberFileName>
+        </TypeIdentifier>
+      </Class>
+    </NestedTypes>
+    <TypeIdentifier>
+      <HashCode>AgAAAOAADCAgMAAEAAGAAAACAAAAQQIABAQBCBAgAAA=</HashCode>
+      <FileName>Form1.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
